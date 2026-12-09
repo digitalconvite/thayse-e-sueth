@@ -34,7 +34,7 @@ document.addEventListener('DOMContentLoaded', function() {
       e.preventDefault();
 
       // Digite aqui o número do WhatsApp que vai receber os dados (DDD + número)
-      const numeroWhatsapp = "5511973968625"; 
+      const numeroWhatsapp = "5521973085376"; 
 
       const nome = document.getElementById('nome').value;
       const celebracao = document.getElementById('presencaCelebracao').value;
@@ -42,10 +42,9 @@ document.addEventListener('DOMContentLoaded', function() {
       const acompanhantes = document.getElementById('acompanhantes').value;
 
       // Formatação da mensagem para o WhatsApp
-      let mensagem = `*Confirmação de Presença - Casamento Noivo & Noiva*\n\n`;
+      let mensagem = `*Confirmação de Presença - Casamento Thayse & Sueth*\n\n`;
       mensagem += `👤 *Nome:* ${nome}\n`;
       mensagem += `⛪ *Celebração:* ${celebracao}\n`;
-      mensagem += `🥂 *Recepção:* ${recepcao}\n`;
       mensagem += `👥 *Acompanhantes:* ${acompanhantes}`;
 
       // Monta e abre a URL no WhatsApp
@@ -105,7 +104,7 @@ document.addEventListener('DOMContentLoaded', function() {
   }
   
   // Data do Casamento: 12 de Dezembro de 2026 às 17:00
-const targetDate = new Date("December 12, 2026 00:00:00").getTime();
+const targetDate = new Date("January 30, 2027 00:00:00").getTime();
 
 function updateCountdown() {
   const now = new Date().getTime();
