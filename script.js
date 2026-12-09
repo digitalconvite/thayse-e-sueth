@@ -38,7 +38,6 @@ document.addEventListener('DOMContentLoaded', function() {
 
       const nome = document.getElementById('nome').value;
       const celebracao = document.getElementById('presencaCelebracao').value;
-      const recepcao = document.getElementById('presencaRecepcao').value;
       const acompanhantes = document.getElementById('acompanhantes').value;
 
       // Formatação da mensagem para o WhatsApp
